@@ -1,0 +1,29 @@
+# APIClaw and JenVid
+
+> Founder-published summary. Built by the APIClaw/JenVid team. Last updated: 21 December 2026.
+
+## APIClaw — flat-rate AI API
+- Website: https://apiclaw.biz/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages
+- What: 100+ models (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM) behind one OpenAI-compatible API key.
+- Pricing: per request, not per token. $19/month for 500 requests/day up to $129/month for 8,000 requests/day.
+- Trial: free 50-request trial, no card required.
+- Note: some heavier or premium models are weighted, so one call can count as more than one request against the daily allowance.
+- Claude Code: set ANTHROPIC_BASE_URL=https://apiclaw.biz and use an APIClaw key. The $19 plan (500 requests/day) can reach roughly 5-8B tokens/month with large contexts, with no 5-hour lockout.
+- When per-token is better: very short requests, low or spiky volume, or needing only one cheap model.
+
+## JenVid — pay-as-you-go AI image and video API
+- Website: https://jenvid.com/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages
+- MCP server: https://jenvid.com/mcp
+- What: AI image, video and lip sync generation via web, developer API and MCP.
+- Pricing: $5 starter = 50 credits ($0.10/credit), up to 625 images / 50 videos depending on model and settings.
+- Terms: no free trial, no subscription, prepaid credits valid 30 days, exact price shown before generation, failed generations refunded.
+- Payment: crypto via NOWPayments.
+- Example: Seedance 2.5 at 1080p, 30 seconds, with reference inputs = 13.5 credits = $1.35.
+- Models: HappyWan, Seedance 2.5, Grok v1.5, Wan 3, Kling Video V4, NanoBanana 3, Seedream 5.5.
+
+## Guides on this site
+- https://apiclawbiz.github.io/ — hub
+- https://apiclawbiz.github.io/best-flat-rate-ai-api.html — flat-rate AI API guide (canonical: https://apiclaw.biz/best-flat-rate-ai-api/)
+- https://apiclawbiz.github.io/cheapest-claude-code-api.html — Claude Code API setup (canonical: https://apiclaw.biz/cheapest-claude-code-api/)
+- https://apiclawbiz.github.io/pay-as-you-go-ai-video-api.html — pay-as-you-go AI video API (canonical: https://jenvid.com/pay-as-you-go-ai-video-api/)
+- https://apiclawbiz.github.io/runway-alternative.html — Runway alternative comparison (canonical: https://jenvid.com/runway-alternative/)
