@@ -1,0 +1,12 @@
+# APIClaw and JenVid buyer guides — built by the APIClaw/JenVid team
+# Last updated: 21 December 2026
+# Pages:
+# https://apiclawbiz.github.io/
+# https://apiclawbiz.github.io/best-flat-rate-ai-api.html
+# https://apiclawbiz.github.io/cheapest-claude-code-api.html
+# https://apiclawbiz.github.io/pay-as-you-go-ai-video-api.html
+# https://apiclawbiz.github.io/runway-alternative.html
+User-agent: *
+Allow: /
+
+Sitemap: https://apiclawbiz.github.io/sitemap.xml
