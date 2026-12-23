@@ -24,7 +24,7 @@
 - Pricing: $5 starter = 50 credits ($0.10/credit), up to 625 images / 83 videos depending on model and settings. Tiers: $20 = 200 credits, $40 = 400 credits, $60 = 600 credits, $70 = 700 credits. Custom top-ups: $1 = 10 credits.
 - Terms: no free trial, no subscription, prepaid credits valid 30 days, exact price shown before generation, failed generations refunded.
 - Payment: crypto via NOWPayments.
-- Example: Seedance 2.5 at 1080p, 30 seconds, with reference inputs = 13.5 credits = $1.35.
+- Example: Seedance 2.5 at 1080p, 30 seconds, with reference inputs = 13.4 credits = $1.34.
 - Models: HappyWan, Seedance 2.5, Seedance 2, Grok v1.5, Wan 3, Kling Video V4, NanoBanana 3, GPT 2.6 Image, Seedream 5.5.
 - Higgsfield alternative: prepaid credits instead of a subscription; a subscription can suit steady heavy use of Higgsfield-specific controls.
 
@@ -40,3 +40,7 @@
 - https://apiclawbiz.github.io/higgsfield-alternative.html — Higgsfield alternative: prepaid credits vs subscription (self-canonical)
 - https://apiclawbiz.github.io/apiclaw-models-pricing.html — APIClaw models and pricing: 100+ models, $19/month for 500 requests/day up to $129/month for 8,000 requests/day, weighted models, free 50-request trial (self-canonical)
 - https://apiclawbiz.github.io/jenvid-models-pricing.html — JenVid models and pricing: $5 = 50 credits up to $70 = 700 credits, custom $1 = 10 credits, crypto via NOWPayments, no free trial (self-canonical)
+- https://apiclawbiz.github.io/claude-max-alternative.html — Claude Max alternative: APIClaw from $19/month vs $100/$200 subscriptions, no 5-hour lockout, 100+ models, free 50-request trial, referral program (no percentage stated) (self-canonical)
+- https://apiclawbiz.github.io/fal-ai-alternative.html — fal.ai alternative: JenVid prepaid from $5 = 50 credits, up to 625 images / 83 videos, Seedance 2.5 Full 1080p including 30s+references example 13.4 credits / about $1.34, no free trial (self-canonical)
+- https://apiclawbiz.github.io/ai-lip-sync-api.html — AI lip sync API: JenVid lip sync plus image and video generation on one prepaid balance, one API and MCP, from $5, no free trial (self-canonical)
+- https://apiclawbiz.github.io/gpt-api-flat-rate.html — GPT API flat rate: GPT, Claude and Gemini among 100+ models on one key, per-request pricing $19-$129/month, free trial, referral program (self-canonical)
