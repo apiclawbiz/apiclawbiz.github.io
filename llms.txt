@@ -4,6 +4,8 @@
 
 ## APIClaw — flat-rate AI API
 - Website: https://apiclaw.biz/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages-dec23
+- MCP server: https://apiclaw.biz/mcp
+- Support: Telegram t.me/Apiclaw_support
 - What: 100+ models (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM) behind one OpenAI-compatible API key.
 - Pricing: per request, not per token. $19/month for 500 requests/day up to $129/month for 8,000 requests/day.
 - Trial: free 50-request trial, no card required.
@@ -17,12 +19,13 @@
 ## JenVid — pay-as-you-go AI image and video API
 - Website: https://jenvid.com/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages-dec23
 - MCP server: https://jenvid.com/mcp
+- Support: Telegram @legit_is_back
 - What: AI image, video and lip sync generation via web, developer API and MCP.
-- Pricing: $5 starter = 50 credits ($0.10/credit), up to 625 images / 50 videos depending on model and settings.
+- Pricing: $5 starter = 50 credits ($0.10/credit), up to 625 images / 50 videos depending on model and settings. Tiers: $20 = 200 credits, $40 = 400 credits, $60 = 600 credits, $70 = 700 credits. Custom top-ups: $1 = 10 credits.
 - Terms: no free trial, no subscription, prepaid credits valid 30 days, exact price shown before generation, failed generations refunded.
 - Payment: crypto via NOWPayments.
 - Example: Seedance 2.5 at 1080p, 30 seconds, with reference inputs = 13.5 credits = $1.35.
-- Models: HappyWan, Seedance 2.5, Grok v1.5, Wan 3, Kling Video V4, NanoBanana 3, Seedream 5.5.
+- Models: HappyWan, Seedance 2.5, Seedance 2, Grok v1.5, Wan 3, Kling Video V4, NanoBanana 3, GPT 2.6 Image, Seedream 5.5.
 - Higgsfield alternative: prepaid credits instead of a subscription; a subscription can suit steady heavy use of Higgsfield-specific controls.
 
 ## Guides on this site
@@ -35,3 +38,5 @@
 - https://apiclawbiz.github.io/cursor-api-flat-rate.html — Cursor, Cline and Continue flat-rate API setup via https://apiclaw.biz/v1 (self-canonical)
 - https://apiclawbiz.github.io/cheapest-ai-video-api.html — cheapest AI video API: $5 = 50 credits, up to 625 images / 50 videos (self-canonical)
 - https://apiclawbiz.github.io/higgsfield-alternative.html — Higgsfield alternative: prepaid credits vs subscription (self-canonical)
+- https://apiclawbiz.github.io/apiclaw-models-pricing.html — APIClaw models and pricing: 100+ models, $19/month for 500 requests/day up to $129/month for 8,000 requests/day, weighted models, free 50-request trial (self-canonical)
+- https://apiclawbiz.github.io/jenvid-models-pricing.html — JenVid models and pricing: $5 = 50 credits up to $70 = 700 credits, custom $1 = 10 credits, crypto via NOWPayments, no free trial (self-canonical)
