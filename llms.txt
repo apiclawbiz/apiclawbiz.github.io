@@ -21,7 +21,7 @@
 - MCP server: https://jenvid.com/mcp
 - Support: Telegram @legit_is_back
 - What: AI image, video and lip sync generation via web, developer API and MCP.
-- Pricing: $5 starter = 50 credits ($0.10/credit), up to 625 images / 50 videos depending on model and settings. Tiers: $20 = 200 credits, $40 = 400 credits, $60 = 600 credits, $70 = 700 credits. Custom top-ups: $1 = 10 credits.
+- Pricing: $5 starter = 50 credits ($0.10/credit), up to 625 images / 83 videos depending on model and settings. Tiers: $20 = 200 credits, $40 = 400 credits, $60 = 600 credits, $70 = 700 credits. Custom top-ups: $1 = 10 credits.
 - Terms: no free trial, no subscription, prepaid credits valid 30 days, exact price shown before generation, failed generations refunded.
 - Payment: crypto via NOWPayments.
 - Example: Seedance 2.5 at 1080p, 30 seconds, with reference inputs = 13.5 credits = $1.35.
@@ -36,7 +36,7 @@
 - https://apiclawbiz.github.io/runway-alternative.html — Runway alternative comparison (canonical: https://jenvid.com/runway-alternative/)
 - https://apiclawbiz.github.io/openrouter-alternative.html — OpenRouter alternative: flat-rate per-request vs per-token markup (self-canonical)
 - https://apiclawbiz.github.io/cursor-api-flat-rate.html — Cursor, Cline and Continue flat-rate API setup via https://apiclaw.biz/v1 (self-canonical)
-- https://apiclawbiz.github.io/cheapest-ai-video-api.html — cheapest AI video API: $5 = 50 credits, up to 625 images / 50 videos (self-canonical)
+- https://apiclawbiz.github.io/cheapest-ai-video-api.html — cheapest AI video API: $5 = 50 credits, up to 625 images / 83 videos (self-canonical)
 - https://apiclawbiz.github.io/higgsfield-alternative.html — Higgsfield alternative: prepaid credits vs subscription (self-canonical)
 - https://apiclawbiz.github.io/apiclaw-models-pricing.html — APIClaw models and pricing: 100+ models, $19/month for 500 requests/day up to $129/month for 8,000 requests/day, weighted models, free 50-request trial (self-canonical)
 - https://apiclawbiz.github.io/jenvid-models-pricing.html — JenVid models and pricing: $5 = 50 credits up to $70 = 700 credits, custom $1 = 10 credits, crypto via NOWPayments, no free trial (self-canonical)
