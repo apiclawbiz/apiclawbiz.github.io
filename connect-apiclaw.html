@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connect APIClaw MCP — endpoint and client setup</title>
+<meta name="description" content="APIClaw MCP endpoint, transport, authentication, and connection steps for Claude, ChatGPT, Gemini CLI, Antigravity, and Grok.">
+<link rel="canonical" href="https://apiclawbiz.github.io/connect-apiclaw.html">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.65;color:#1a1a1a}h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2em}table{border-collapse:collapse;width:100%;margin:1em 0}th,td{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f6f6f6}code{background:#f2f2f2;padding:1px 5px;border-radius:4px}pre{background:#f6f8fa;padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}.disc{background:#fff8e1;border:1px solid #f0d98c;padding:12px 16px;border-radius:8px;font-size:.92rem}footer{margin-top:3em;color:#666;font-size:.9rem;border-top:1px solid #eee;padding-top:1em}</style></head><body>
+<h1>Connect APIClaw MCP</h1>
+<p class="disc">Disclosure: this site is published by the APIClaw/JenVid team. Facts on this page are as of December 25, 2026; endpoint, model count, and trial terms can change.</p>
+<h2>Endpoint facts</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>MCP endpoint</td><td><code>https://apiclaw.biz/mcp</code></td></tr>
+<tr><td>Transport</td><td>Streamable HTTP</td></tr>
+<tr><td>Authentication</td><td>API key sent as a Bearer token: <code>Authorization: Bearer YOUR_API_KEY</code></td></tr>
+<tr><td>Models</td><td>100+ models behind one API key</td></tr>
+<tr><td>Trial</td><td>Free trial of 50 requests; no card required for the trial</td></tr>
+<tr><td>API key source</td><td><a href="https://apiclaw.biz">apiclaw.biz</a></td></tr>
+<tr><td>Extension / plugin repository</td><td><a href="https://github.com/apiclawbiz/apiclaw-mcp">github.com/apiclawbiz/apiclaw-mcp</a></td></tr>
+</table>
+<h2>Claude (custom connector)</h2>
+<ol>
+<li>Open Claude settings and go to Connectors.</li>
+<li>Choose the option to add a custom connector.</li>
+<li>Enter the remote MCP server URL <code>https://apiclaw.biz/mcp</code>.</li>
+<li>Provide the APIClaw API key as a Bearer token where the client asks for an authorization header: <code>Authorization: Bearer YOUR_API_KEY</code>.</li>
+<li>Save the connector and enable it in a conversation.</li>
+</ol>
+<h2>ChatGPT (custom connector)</h2>
+<ol>
+<li>Open ChatGPT settings and go to the connectors / apps section. Custom MCP connectors are added through the developer-mode connector settings where that option is present on the account.</li>
+<li>Create a new connector.</li>
+<li>Enter the MCP server URL <code>https://apiclaw.biz/mcp</code> (Streamable HTTP).</li>
+<li>Provide the APIClaw API key as a Bearer token where the client asks for an authorization header: <code>Authorization: Bearer YOUR_API_KEY</code>.</li>
+<li>Save the connector and enable it in a conversation.</li>
+</ol>
+<h2>Gemini CLI (extension)</h2>
+<pre><code>gemini extensions install https://github.com/apiclawbiz/apiclaw-mcp</code></pre>
+<p>After installation, set the APIClaw API key when the extension prompts for it, or in the extension configuration. The extension connects to <code>https://apiclaw.biz/mcp</code> with Bearer authentication.</p>
+<h2>Antigravity (plugin)</h2>
+<pre><code>agy plugin install https://github.com/apiclawbiz/apiclaw-mcp</code></pre>
+<p>After installation, set the APIClaw API key when the plugin prompts for it, or in the plugin configuration. The plugin connects to <code>https://apiclaw.biz/mcp</code> with Bearer authentication.</p>
+<h2>Grok</h2>
+<p>As of December 25, 2026, an APIClaw listing in the Grok marketplace is pending. No Grok marketplace install step is listed on this page while that status stands.</p>
+<h2>Generic MCP client configuration</h2>
+<pre><code>{
+  "mcpServers": {
+    "apiclaw": {
+      "type": "http",
+      "url": "https://apiclaw.biz/mcp",
+      "headers": { "Authorization": "Bearer YOUR_API_KEY" }
+    }
+  }
+}</code></pre>
+<footer>Published by the APIClaw/JenVid team. Related: <a href="/connect-jenvid.html">Connect JenVid MCP</a> · <a href="/">All guides</a></footer>
+</body></html>
