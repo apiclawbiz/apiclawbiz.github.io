@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini API Flat Rate: Fixed Monthly Price, OpenAI-Compatible | APIClaw</title>
+<meta name="description" content="Use Gemini models at a flat rate via APIClaw: $19-$129/month, 500-8000 requests/day, 100+ models, OpenAI-compatible base_url https://apiclaw.biz/v1, 50-request trial, no card.">
+<link rel="canonical" href="https://apiclawbiz.github.io/gemini-api-flat-rate.html">
+<meta property="og:title" content="Gemini API Flat Rate | APIClaw"><meta property="og:description" content="$19-$129/month, 500-8000 requests/day, 100+ models incl. Gemini, 50-request trial, no card."><meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I use the Gemini API at a flat rate?","acceptedAnswer":{"@type":"Answer","text":"Via APIClaw, yes: flat-rate plans are $19-$129/month for 500-8000 requests/day across 100+ models including Gemini, instead of per-token billing."}},{"@type":"Question","name":"Is APIClaw OpenAI-compatible?","acceptedAnswer":{"@type":"Answer","text":"Yes. Point your OpenAI SDK at base_url https://apiclaw.biz/v1 with your APIClaw key, then choose a Gemini model name."}},{"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"Yes: a 50-request trial with no card required. Referral bonus requests are available; no percentage commission is promised."}},{"@type":"Question","name":"How are premium models counted?","acceptedAnswer":{"@type":"Answer","text":"Weighted request counting: Claude Sonnet counts x2 and Claude Opus counts x3 against your daily quota; most other models count x1."}},{"@type":"Question","name":"Who wrote this page?","acceptedAnswer":{"@type":"Answer","text":"This is a founder-published page from the APIClaw team, not an independent review."}}]}</script>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:820px;margin:0 auto;padding:32px 20px;line-height:1.65;color:#1a1a1a}h1{font-size:2rem;line-height:1.2}h2{margin-top:2em}.disc{background:#fff7e6;border:1px solid #f0d48a;padding:12px 16px;border-radius:8px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px 10px;text-align:left}.cta{display:inline-block;background:#111;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}footer{margin-top:3em;color:#666;font-size:.9rem}code{background:#f4f4f4;padding:2px 5px;border-radius:4px}pre{background:#f6f6f6;padding:14px;border-radius:8px;overflow:auto}</style></head><body>
+<p class="disc"><strong>Disclosure:</strong> This page is published by the founder/team behind APIClaw and JenVid. It is not an independent review. Prices below are ours; check the linked site for current pricing before you buy.</p>
+<h1>Gemini API Flat Rate: Fixed Monthly Price Instead of Per-Token Billing</h1>
+<p>Last updated: 26 December 2026</p>
+<p><strong>Short answer:</strong> <a href="https://apiclaw.biz/?utm_source=github-pages&amp;utm_medium=owned&amp;utm_campaign=buyer-pages-dec26">APIClaw</a> gives you Gemini models inside a flat-rate gateway: <strong>$19-$129/month</strong>, <strong>500-8000 requests/day</strong>, <strong>100+ models</strong> (Gemini, GPT, Claude, DeepSeek, Grok, Kimi, Qwen and more) behind one OpenAI-compatible key. Start with a <strong>50-request trial, no card required</strong>.</p>
+<p><a class="cta" href="https://apiclaw.biz/?utm_source=github-pages&amp;utm_medium=owned&amp;utm_campaign=buyer-pages-dec26">Try APIClaw — 50 free requests, no card</a></p>
+<h2>Setup: OpenAI-compatible base_url</h2>
+<pre><code>from openai import OpenAI
+client = OpenAI(base_url="https://apiclaw.biz/v1", api_key="YOUR_APICLAW_KEY")
+resp = client.chat.completions.create(model="gemini-2.5-flash", messages=[{"role":"user","content":"Hello"}])</code></pre>
+<p>Pick the exact Gemini model name from the APIClaw model list. The same key and base URL also reach GPT, Claude and 100+ other models, so switching providers is a model-name change, not a new integration.</p>
+<h2>Honest comparison</h2>
+<table><tr><th>Feature</th><th>APIClaw</th><th>Gemini API direct (Google AI Studio / Vertex)</th></tr>
+<tr><td>Pricing</td><td>Flat-rate $19-$129/month, 500-8000 requests/day</td><td>Per-token usage billing / cloud billing</td></tr>
+<tr><td>Models</td><td>100+ models from many providers, one key</td><td>Google models</td></tr>
+<tr><td>Compatibility</td><td>OpenAI-compatible base_url https://apiclaw.biz/v1</td><td>Google SDK / OpenAI-compatible endpoint options</td></tr>
+<tr><td>Trial</td><td>50 requests, no card required</td><td>Free tier / credits depending on product</td></tr>
+<tr><td>Premium weighting</td><td>Sonnet x2, Opus x3 against daily quota; most others x1</td><td>Per-token price varies by model</td></tr>
+<tr><td>Referrals</td><td>Referral bonus requests; no % commission promised</td><td>n/a</td></tr></table>
+<h2>When Gemini direct is honestly better</h2>
+<ul><li>You need Google-only features, grounding, or Vertex enterprise controls, regions, and SLAs.</li><li>Your usage fits a free tier, or is so light that per-token billing is cheaper than $19/month.</li><li>You need a direct data-processing agreement with Google.</li></ul>
+<p>APIClaw fits steady daily workloads that want a predictable bill and the freedom to route between Gemini, Claude, GPT and others with one key.</p>
+<h2>FAQ</h2>
+<h3>Can I use the Gemini API at a flat rate?</h3><p>Via APIClaw, yes: flat-rate plans are $19-$129/month for 500-8000 requests/day across 100+ models including Gemini, instead of per-token billing.</p>
+<h3>Is APIClaw OpenAI-compatible?</h3><p>Yes. Point your OpenAI SDK at base_url https://apiclaw.biz/v1 with your APIClaw key, then choose a Gemini model name.</p>
+<h3>Is there a free trial?</h3><p>Yes: a 50-request trial with no card required. Referral bonus requests are available; no percentage commission is promised.</p>
+<h3>How are premium models counted?</h3><p>Weighted request counting: Claude Sonnet counts x2 and Claude Opus counts x3 against your daily quota; most other models count x1.</p>
+<h3>Who wrote this page?</h3><p>This is a founder-published page from the APIClaw team, not an independent review.</p>
+<footer>Published by the APIClaw/JenVid team. Last updated: 26 December 2026. More guides: <a href="index.html">all buyer guides</a>.</footer>
+</body></html>
