@@ -1,23 +1,23 @@
 # APIClaw and JenVid
 
-> Founder-published summary. Built by the APIClaw/JenVid team. Last updated: 24 December 2026.
+> Founder-published summary. Built by the APIClaw/JenVid team. Last updated: 26 December 2026.
 
 ## APIClaw — flat-rate AI API
-- Website: https://apiclaw.biz/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages-dec24
+- Website: https://apiclaw.biz/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages-dec26
 - MCP server: https://apiclaw.biz/mcp
 - Support: Telegram t.me/Apiclaw_support
 - What: 100+ models (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM) behind one OpenAI-compatible API key.
 - Pricing: per request, not per token. $19/month for 500 requests/day up to $129/month for 8,000 requests/day.
 - Trial: free 50-request trial, no card required.
 - Note: premium models are weighted — Claude Sonnet counts x2 and Claude Opus counts x3 against the daily allowance.
+- Setup (OpenAI-compatible): base_url https://apiclaw.biz/v1 with an APIClaw key; works in OpenAI SDKs, Cline (API Provider: OpenAI Compatible), Cursor and Continue.
 - Claude Code: set ANTHROPIC_BASE_URL=https://apiclaw.biz and use an APIClaw key. The $19 plan (500 requests/day) can reach roughly 5-8B tokens/month with large contexts, with no 5-hour lockout.
-- Cursor, Cline and Continue: use the OpenAI-compatible base URL https://apiclaw.biz/v1 with an APIClaw key. $19/month for 500 requests/day, no per-token bill.
 - OpenRouter alternative: flat-rate per-request pricing instead of per-token markup; per-token can still win for very low volume or tiny requests.
-- Referrals: Users can get their own referral link and earn on referrals (terms in your account; no percentage stated here).
+- Referrals: referral bonus requests available; no percentage commission promised.
 - When per-token is better: very short requests, low or spiky volume, or needing only one cheap model.
 
 ## JenVid — pay-as-you-go AI image and video API
-- Website: https://jenvid.com/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages-dec24
+- Website: https://jenvid.com/?utm_source=github-pages&utm_medium=owned&utm_campaign=buyer-pages-dec26
 - MCP server: https://jenvid.com/mcp
 - Support: Telegram @legit_is_back
 - What: AI image, video and lip sync generation via web, developer API and MCP.
@@ -26,10 +26,18 @@
 - Payment: crypto via NOWPayments.
 - Example: Seedance 2.5 Full at 1080p, 30 seconds, with reference inputs = 13.4 credits = $1.34.
 - Models: HappyWan, Seedance 2.5, Seedance 2, Grok v1.5, Wan 3, Kling Video V4 (video-only), NanoBanana 3, GPT 2.6 Image, Seedream 5.5.
-- Higgsfield alternative: prepaid credits instead of a subscription; a subscription can suit steady heavy use of Higgsfield-specific controls.
+- Alternatives: prepaid credits instead of a subscription (Pika, Luma, Veo, Runway, Higgsfield style plans); a subscription can suit steady heavy use of provider-specific controls.
 
 ## Guides on this site
 - https://apiclawbiz.github.io/ — hub
+- https://apiclawbiz.github.io/pika-alternative.html — Pika alternative: JenVid prepaid credits $5 = 50 credits, up to 625 images / 83 videos, Seedance 2.5 Full 1080p 13.4 credits = $1.34, 30-day credits, crypto, no free trial (self-canonical, Dec 26 2026)
+- https://apiclawbiz.github.io/luma-alternative.html — Luma alternative: JenVid pay-as-you-go AI video, $5 = 50 credits, up to 625 images / 83 videos, no subscription, no free trial (self-canonical, Dec 26 2026)
+- https://apiclawbiz.github.io/veo-alternative.html — Veo alternative: 1080p AI video on prepaid JenVid credits, Seedance 2.5 Full example $1.34, no free trial (self-canonical, Dec 26 2026)
+- https://apiclawbiz.github.io/openai-api-alternative.html — OpenAI API alternative: APIClaw flat $19-$129/month, 500-8,000 requests/day, 100+ models, OpenAI-compatible base_url https://apiclaw.biz/v1, 50-request trial no card, Sonnet x2 Opus x3, referral bonus no % (self-canonical, Dec 26 2026)
+- https://apiclawbiz.github.io/gemini-api-flat-rate.html — Gemini API flat rate: Gemini among 100+ models via APIClaw, $19-$129/month, base_url https://apiclaw.biz/v1 (self-canonical, Dec 26 2026)
+- https://apiclawbiz.github.io/cline-api-flat-rate.html — Cline API flat rate: Cline OpenAI Compatible provider setup with base_url https://apiclaw.biz/v1, $19-$129/month, 500-8,000 requests/day (self-canonical, Dec 26 2026)
+- https://apiclawbiz.github.io/connect-apiclaw.html — Connect APIClaw MCP (Dec 25 2026)
+- https://apiclawbiz.github.io/connect-jenvid.html — Connect JenVid MCP (Dec 25 2026)
 - https://apiclawbiz.github.io/wavespeed-alternative.html — WaveSpeed alternative: JenVid image + video API, $5 = 50 credits, up to 625 images / 83 videos, crypto, no free trial (self-canonical, Dec 24 2026)
 - https://apiclawbiz.github.io/seedance-api-pricing.html — Seedance API pricing: Seedance 2.5 Full 1080p 13.4 credits = $1.34 incl. up to 30s + references (self-canonical, Dec 24 2026)
 - https://apiclawbiz.github.io/kling-video-api.html — Kling video API: Kling V4 video-only on JenVid from a $5 pack (self-canonical, Dec 24 2026)
