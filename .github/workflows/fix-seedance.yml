@@ -40,7 +40,7 @@ jobs:
           (r'(?:A |a )?Seedance (?:2\.5|example|generation)(?:(?!\.\s)[^"<])*?(?:13\.4 credits|13\.4-credit|\$1\.34)(?:(?!\.\s)[^"<])*?(?=\.|, (?!(?:that is )?about \$|which is \$)|<|")',C),
           (r', (?:that is )?about (?:<strong>)?\$1\.34(?:</strong>)?',""),
           (r' — about (?:<strong>)?\$1\.34(?:</strong>)?',""),
-          (r'<h2>Worked example</h2>',"<h2>Pricing</h2>"),
+          (r', that is <strong>about \$1\.34</strong>',""),           (r' ?<strong>\$1\.34</strong> at starter-pack rates',""),           (r' ?<strong>\$1\.34</strong>',""),           (r'<h2>Example generation</h2>',"<h2>Pricing</h2>"),           (r'<h2>Worked example</h2>',"<h2>Pricing</h2>"),
           (r'1080p example</td><td>Exact per-model',"Pricing</td><td>Exact per-model"),
           ]
           changed=[]; counts=[0]*len(P); before={}; after={}
